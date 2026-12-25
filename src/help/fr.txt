@@ -1,0 +1,88 @@
+## Présentation
+Scannez dans votre logiciel habituel. WarehouseFinder compare le code entier à une colonne de votre liste. Seule une correspondance déclenche une consigne.
+
+Le code et Entrée parviennent au champ actif. Le programme ne localise pas le stock, ne le modifie pas et ne bloque pas les expéditions. Contrôlez avant validation.
+
+## Cas en entrepôt
+Retours · Repérez un article à démonter par sa référence.
+
+Qualité · Isolez un lot par son numéro.
+
+Tri · Repérez un colis par son suivi.
+
+Expédition · Vérifiez les accessoires de la commande avant fermeture.
+
+Inventaire · Identifiez un appareil à réparer par son numéro de série. Une référence commune ne distingue pas deux exemplaires.
+
+## Démarrage rapide
+Gardez tout le dossier avec _internal dans un emplacement accessible en écriture. Lancez WarehouseFinder.exe. Utilisez un lecteur en mode clavier terminé par Entrée. Aucun appairage, Excel ou accès Internet requis.
+
+Choisissez Importer Excel / CSV ou Ajouter. Vérifiez Feuille, Ligne d’en-tête et Aperçu. Pour Colonne du code, choisissez la colonne du code réellement lu. La liste reste disponible au redémarrage.
+
+Cliquez sur Démarrer la surveillance. Placez le curseur dans le champ de votre logiciel. Terminez par Arrêter la surveillance.
+
+Réduisez cette fenêtre ou passez à votre application de travail habituelle. Une alerte signale chaque résultat. La surveillance continue en mode réduit et cesse à la fermeture.
+
+## Tester un scan
+Tester l’alerte affiche un aperçu sans vérifier le lecteur ni enregistrer de résultat.
+
+Exportez avant de remplacer la liste. Dans 示例清单.xlsx, choisissez Parent SKU pour le code et SKU/Parts pour la mise en évidence. Activez la surveillance. Scannez le code-barres WF-001 dans le Bloc-notes. Vérifiez le code, le saut de ligne et la consigne de remise au contrôle qualité. Consultez Historique. Une vraie lecture compte. Un code absent ne déclenche rien.
+
+## Préparer une liste
+Depuis Importer Excel / CSV, choisissez Télécharger le modèle standard ou gardez vos en-têtes. Seul le code est obligatoire. Passez au format texte avant de saisir 001258. Les codes vides sont ignorés. CSV avec virgule ou point-virgule.
+
+Choisissez séparément les champs de la liste et de l’alerte. Mettez la consigne en évidence. Date limite incluse, vide pour une validité illimitée. Mémorisez les réglages pour des en-têtes identiques dans le même ordre. Seules les valeurs enregistrées sont lues. Réimportez après modification.
+
+.xlsx · .xlsm · CSV (UTF-8)
+
+Code recherché   ·   Nom de l’article   ·   Référence   ·   Consignes   ·   Notes   ·   Valide jusqu’au
+
+Champs  →  Colonne du code   ·   Colonnes visibles   ·   Champs d’alerte   ·   Mise en évidence
+
+Valide jusqu’au   YYYY-MM-DD
+
+## Lire les résultats
+La casse et les espaces aux extrémités sont ignorés. Deux lignes valides du même code apparaissent ensemble. La première lecture indique deux lignes et un scan. La suivante porte le compteur à deux. Les lignes restent présentes. Ce compteur ne mesure pas les pièces distinctes.
+
+Sélectionnez une entrée puis Voir le détail pour consulter le dernier résultat.
+
+## Gestion et export
+Entrée passe au champ suivant. Validez avec Enregistrer. La recherche inclut les colonnes masquées. Modifiez une ligne. La suppression vise les lignes cochées ou, à défaut, la ligne sélectionnée. Supprimer la dernière arrête la surveillance et conserve l’historique.
+
+Exporter toute la liste inclut toutes les lignes et colonnes masquées. Dans Historique, Exporter Excel enregistre les résultats filtrés. Effacez le filtre pour tout exporter.
+
+## Questions fréquentes
+Aucune alerte ? Vérifiez la liste, la date, les zéros initiaux et Entrée dans le Bloc-notes. Ne testez pas par collage ni dans WarehouseFinder. Ajustez les délais si nécessaire. Pour les longues consignes, choisissez Manuelle dans Paramètres d’alerte.
+
+Une seule instance par session Windows. Afficher la fenêtre principale restaure la fenêtre. Annuler la laisse en l’état.
+
+Détection par vitesse, 3 caractères minimum puis Entrée. La frappe rapide peut déclencher une alerte.
+
+Paramètres  →  Réglages de surveillance
+Intervalle maximal (ms)   ≤ 300 ms
+Seuil moyen (ms)   < 80 ms
+
+Paramètres  →  Paramètres d’alerte
+Fermeture automatique   3 / 5 / 10 / 15 / 20 / 30 / 60 s · Manuelle
+Confirmation et décompte rouge centrés. Le bouton devient vert au survol.
+Suspendre le décompte au survol de la fenêtre ✓ / ✗
+
+## Sécurité des données
+La surveillance traite les frappes dans les autres fenêtres. Arrêtez-la avant de saisir un mot de passe. Le texte sans correspondance n’est pas conservé. Les appareils sans identifiant partagent un canal.
+
+Exportez avant suppression ou remplacement. Pas de sauvegarde automatique. Vérifiez les champs masqués et les noms Windows avant partage. Pour changer de PC, fermez le logiciel et copiez tout le dossier avec data.
+
+%LOCALAPPDATA%\WarehouseFinder
+language.txt  ·  alerts.json  ·  monitor.json
+
+## À propos
+F1 ouvre le guide. Tapez un terme et appuyez sur Entrée pour chaque résultat suivant. Ctrl+C copie la sélection. Échap ferme le guide. La langue choisie ne traduit pas la liste.
+
+WarehouseFinder  ·  Windows  ·  Monoposte
+Paramètres  →  À propos  →  Versions
+
+Développeur   Liu Yonghui
+© 2026 Liu Yonghui. Tous droits réservés.
+
+WarehouseFinder Free V1.0.0
+Gratuit à vie pour un usage personnel ou interne en entreprise. Sans inscription ni activation.

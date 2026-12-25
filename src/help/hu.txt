@@ -1,0 +1,88 @@
+## Áttekintés
+Olvassa be a kódot a megszokott programban. A WarehouseFinder a teljes kódot a lista egy oszlopával veti össze. Csak találatkor jelenik meg utasítás.
+
+A kód és az Enter az aktív mezőbe jut. A program nem határozza meg az áru helyét, nem módosít készletet és nem állítja le a feladást. Ellenőrizzen jóváhagyás előtt.
+
+## Raktári példák
+Visszáru · Cikkszám alapján keressen alkatrésznek való terméket.
+
+Minőség · Tételszám alapján küldje ellenőrzésre az árut.
+
+Válogatás · Keresse meg a csomagot nyomkövetési számmal.
+
+Feladás · Zárás előtt ellenőrizze a rendelés tartozékait.
+
+Leltár · Sorozatszámmal azonosítsa a javítandó eszközt. A közös termékkód nem különbözteti meg a darabokat.
+
+## Gyors kezdés
+A teljes mappát az _internal könyvtárral együtt írható helyen tartsa. Indítsa el a WarehouseFinder.exe fájlt. A leolvasó billentyűzet módban működjön, a végén Enterrel. Nem kell párosítás, Excel vagy internet.
+
+Válasszon a Excel / CSV import és Új közül. Ellenőrizze ezeket: Munkalap, Fejléc sora, Előnézet. A Kód oszlopa mezőben a ténylegesen beolvasott kód oszlopát adja meg. A lista újraindítás után is megmarad.
+
+Kattintson a Figyelés indítása gombra. Tegye a kurzort a munkaprogram megfelelő mezőjébe. Végül kattintson a Figyelés leállítása gombra.
+
+Kicsinyítse le az ablakot, vagy váltson a megszokott munkaprogramjára. Találatkor értesítést kap. A figyelés kis méretben is fut, bezáráskor leáll.
+
+## Próbaolvasás
+A Próbaértesítés csak mintát mutat. Nem teszteli a leolvasót és nem készít bejegyzést.
+
+Az import lecseréli a listát. Előtte exportáljon. A 示例清单.xlsx fájlban a Parent SKU legyen a kód, a SKU/Parts a kiemelés. Indítsa el a figyelést, majd a Jegyzettömbben olvassa be a WF-001 vonalkódot. A kód és a sortörés mellett minőségellenőrzésre utasító jelzés várható. Ellenőrizze a Találatok lapot. A valódi találat számít. Idegen kód nem jelez.
+
+## Lista készítése
+A Excel / CSV import menüben válassza a Szabványos sablon letöltése lehetőséget vagy használjon saját fejlécet. Csak a kód kötelező. A 001258 előtt állítson be szövegformátumot. Az üres kódok kimaradnak. CSV-ben vessző vagy pontosvessző használható.
+
+Külön válassza ki a lista és a jelzés mezőit. Emelje ki a teendőt. A lejárat napja még érvényes, üresen nincs korlát. Azonos sorrendű fejlécekhez menthetők a beállítások. A mentett értékek kerülnek be. Változás után importáljon újra.
+
+.xlsx · .xlsm · CSV (UTF-8)
+
+Keresési kód   ·   Termék neve   ·   Hivatkozás   ·   Utasítások   ·   Megjegyzések   ·   Érvényesség vége
+
+Mezők  →  Kód oszlopa   ·   Listaoszlopok   ·   Felugró mezők   ·   Kiemelés
+
+Érvényesség vége   YYYY-MM-DD
+
+## Találatok értelmezése
+A kis- és nagybetűk, valamint a szélső szóközök nem számítanak. Két érvényes sor egy ablakban jelenik meg. Az első olvasás két sort és egy beolvasást mutat. A következő kettőre növeli a számlálót. A sorok megmaradnak. Ez nem az egyedi darabok száma.
+
+Válasszon bejegyzést, majd kattintson a Részletek gombra az utolsó találatért.
+
+## Kezelés és export
+Enterrel léphet tovább. Mentéshez kattintson a Mentés gombra. A keresés a rejtett oszlopokra is kiterjed. Egy sort szerkeszthet. Törléskor a bejelölt sorok, jelölés nélkül a kiválasztott sor törlődik. Az utolsó törlése leállítja a figyelést. Az előzmények megmaradnak.
+
+A Teljes lista exportja a rejtett oszlopokat is tartalmazza. A Találatok lapon a Excel export csak az aktuális találatokat menti. Minden sorhoz törölje a szűrőt.
+
+## Gyakori kérdések
+Nincs jelzés? Ellenőrizze a listát, a lejáratot, a kezdő nullákat és az Entert a Jegyzettömbben. Ne beillesztéssel vagy a WarehouseFinderben teszteljen. Szükség esetén módosítsa az időhatárokat. Hosszú szövegnél a Értesítési beállítások alatt válassza ezt: Kézi.
+
+Windows-munkamenetenként egy példány futhat. A Főablak megjelenítése visszaállítja az ablakot. A Mégse nem változtat rajta.
+
+Sebesség alapján, legalább 3 karakter és Enter. Gyors gépelés is jelezhet.
+
+Beállítások  →  Figyelési beállítások
+Maximális időköz (ms)   ≤ 300 ms
+Átlagos időköz határa (ms)   < 80 ms
+
+Beállítások  →  Értesítési beállítások
+Automatikus bezárás   3 / 5 / 10 / 15 / 20 / 30 / 60 s · Kézi
+Középre igazított megerősítés és piros számláló. Az egérmutató alatt a gomb zöldre vált.
+Visszaszámlálás szüneteltetése az ablak fölött ✓ / ✗
+
+## Adatvédelem
+A figyelés más ablakok billentyűleütéseit is feldolgozza. Jelszó előtt állítsa le. Nem egyező szöveget nem ment. Az azonosító nélküli eszközök közös csatornát használnak.
+
+Törlés vagy csere előtt exportáljon. Nincs automatikus mentés. Megosztás előtt ellenőrizze a rejtett mezőket és a Windows-felhasználóneveket. Költözéshez zárja be a programot és másolja át az egész mappát a data könyvtárral együtt.
+
+%LOCALAPPDATA%\WarehouseFinder
+language.txt  ·  alerts.json  ·  monitor.json
+
+## Névjegy
+F1 nyitja az útmutatót. Írjon be egy szót, majd Enterrel lépjen a következő találatra. Ctrl+C másolja a kijelölést. Esc bezárja az ablakot. A nyelvváltás nem fordítja le a listát.
+
+WarehouseFinder  ·  Windows  ·  Önálló verzió
+Beállítások  →  Névjegy  →  Verziók
+
+Fejlesztő   Liu Yonghui
+© 2026 Liu Yonghui. Minden jog fenntartva.
+
+WarehouseFinder Free V1.0.0
+Magáncélra és vállalaton belül tartósan ingyenes. Nincs szükség regisztrációra vagy aktiválásra.

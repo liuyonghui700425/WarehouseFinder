@@ -1,0 +1,88 @@
+## Wprowadzenie
+Skanuj w swoim programie. WarehouseFinder porównuje cały kod z jedną kolumną listy. Instrukcja pojawia się tylko po dopasowaniu.
+
+Kod i Enter trafiają do aktywnego pola. Program nie wskazuje regału, nie zmienia stanów ani nie blokuje wysyłki. Sprawdzaj przed zatwierdzeniem.
+
+## Przykłady z magazynu
+Zwroty · Znajdź produkt na części według SKU.
+
+Jakość · Skieruj partię do kontroli po jej numerze.
+
+Sortowanie · Znajdź paczkę po numerze przesyłki.
+
+Wysyłka · Sprawdź akcesoria przed zamknięciem kartonu.
+
+Inwentaryzacja · Wybierz urządzenie do naprawy po numerze seryjnym. Wspólny kod produktu nie odróżnia sztuk.
+
+## Szybki start
+Zachowaj cały folder z _internal w miejscu z prawem zapisu. Uruchom WarehouseFinder.exe. Skaner w trybie klawiatury powinien wysyłać Enter na końcu. Nie potrzeba parowania, Excela ani internetu.
+
+Wybierz Import Excel / CSV lub Dodaj. Sprawdź Arkusz, Wiersz nagłówka i Podgląd. W polu Kolumna kodu wybierz kolumnę z faktycznie skanowanym kodem. Lista pozostaje po restarcie.
+
+Kliknij Rozpocznij nasłuch. Ustaw kursor we właściwym polu programu roboczego. Na koniec wybierz Zatrzymaj nasłuch.
+
+Zminimalizuj okno lub przejdź do programu, w którym zwykle pracujesz. Trafienia wywołują alert. Minimalizacja nie przerywa nasłuchu, zamknięcie go kończy.
+
+## Test skanowania
+Test alertu wyświetla przykład bez sprawdzania skanera i bez zapisu.
+
+Import zastępuje listę. Najpierw ją wyeksportuj. W 示例清单.xlsx ustaw Parent SKU jako kod i SKU/Parts jako wyróżnienie. Włącz nasłuch i zeskanuj kod WF-001 w Notatniku. Oczekuj kodu, nowego wiersza i polecenia przekazania do kontroli jakości. Sprawdź Historia trafień. Dopasowanie jest liczone. Kod spoza listy nie wywoła alertu.
+
+## Przygotowanie listy
+W menu Import Excel / CSV wybierz Pobierz standardowy szablon lub zachowaj własne nagłówki. Wymagany jest tylko kod. Przed wpisaniem 001258 ustaw format tekstowy. Puste kody są pomijane. CSV używa przecinka lub średnika.
+
+Wybierz oddzielnie pola listy i alertu. Wyróżnij polecenie. Data końcowa włącznie, puste pole bez limitu. Możesz zapamiętać ustawienia dla identycznych nagłówków w tej samej kolejności. Odczytywane są zapisane wartości. Po zmianie źródła ponów import.
+
+.xlsx · .xlsm · CSV (UTF-8)
+
+Szukany kod   ·   Nazwa produktu   ·   Numer referencyjny   ·   Instrukcje   ·   Uwagi   ·   Ważne do
+
+Pola  →  Kolumna kodu   ·   Kolumny listy   ·   Pola powiadomienia   ·   Wyróżnienie
+
+Ważne do   YYYY-MM-DD
+
+## Wyniki dopasowania
+Wielkość liter i skrajne spacje nie mają znaczenia. Dwa ważne wiersze z tym samym kodem pojawiają się razem. Pierwszy odczyt oznacza dwa wpisy i jeden skan. Kolejny zwiększa licznik do dwóch. Wiersze pozostają. Licznik nie określa liczby różnych sztuk.
+
+Wybierz wpis i Szczegóły, aby zobaczyć ostatnie dopasowanie.
+
+## Zarządzanie i eksport
+Enter przechodzi dalej. Zatwierdź przez Zapisz. Wyszukiwanie obejmuje ukryte kolumny. Edytuj jeden wiersz. Usuwane są zaznaczone pola wyboru lub bieżący wiersz, gdy nic nie zaznaczono. Usunięcie ostatniego zatrzymuje nasłuch. Historia pozostaje.
+
+Eksportuj całą listę obejmuje wszystkie dane z ukrytymi kolumnami. W Historia trafień opcja Eksport do Excel zapisuje tylko wyniki zapytania. Wyczyść filtr, aby zobaczyć całość.
+
+## Częste pytania
+Brak alertu? Sprawdź listę, ważność, zera początkowe i Enter w Notatniku. Nie testuj przez wklejanie ani w samym programie. W razie potrzeby dostosuj czasy. Dla długich opisów wybierz Ręcznie w Ustawienia alertu.
+
+Jedna kopia na sesję Windows. Pokaż okno główne przywraca okno, Anuluj pozostawia je bez zmian.
+
+Wykrywanie według tempa. Minimum 3 znaki i Enter. Szybkie pisanie może wywołać alert.
+
+Ustawienia  →  Ustawienia nasłuchu
+Maks. odstęp (ms)   ≤ 300 ms
+Limit średniego odstępu (ms)   < 80 ms
+
+Ustawienia  →  Ustawienia alertu
+Automatyczne zamknięcie   3 / 5 / 10 / 15 / 20 / 30 / 60 s · Ręcznie
+Wyśrodkowane potwierdzenie i czerwony licznik. Po najechaniu przycisk zmienia kolor na zielony.
+Wstrzymaj odliczanie po najechaniu na okno ✓ / ✗
+
+## Ochrona danych
+Nasłuch przetwarza wpisy z innych okien. Wyłącz go przed podaniem hasła. Niedopasowany tekst nie jest zapisywany. Urządzenia bez identyfikatora dzielą kanał.
+
+Eksportuj przed usunięciem lub zastąpieniem. Brak automatycznej kopii. Przed udostępnieniem sprawdź ukryte pola i nazwy użytkowników Windows. Aby przenieść dane, zamknij program i skopiuj cały folder wraz z data.
+
+%LOCALAPPDATA%\WarehouseFinder
+language.txt  ·  alerts.json  ·  monitor.json
+
+## O programie
+F1 otwiera pomoc. Wpisz słowo i naciskaj Enter, by przechodzić do kolejnych wyników. Ctrl+C kopiuje zaznaczenie. Esc zamyka okno. Zmiana języka nie tłumaczy listy.
+
+WarehouseFinder  ·  Windows  ·  Wersja lokalna
+Ustawienia  →  O programie  →  Historia wersji
+
+Twórca   Liu Yonghui
+© 2026 Liu Yonghui. Wszelkie prawa zastrzeżone.
+
+WarehouseFinder Free V1.0.0
+Na stałe bezpłatna do użytku osobistego i wewnątrz firmy. Bez rejestracji i aktywacji.

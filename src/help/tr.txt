@@ -1,0 +1,88 @@
+## Genel bakış
+Çalıştığınız programda taramaya devam edin. WarehouseFinder tam kodu listenin tek bir sütunuyla karşılaştırır. Yalnızca eşleştiğinde talimat gösterir.
+
+Kod ve Enter etkin alana ulaşır. Program rafı bulmaz, stok değiştirmez ve sevkiyatı engellemez. İşlemi onaylamadan önce kontrol edin.
+
+## Depo örnekleri
+İade · Yedek parça için ürün kodunu tarayın.
+
+Kalite · Parti numarasıyla incelemeye ayırın.
+
+Ayırma · Takip numarasıyla paketi bulun.
+
+Sevkiyat · Kutuyu kapatmadan siparişin aksesuarlarını kontrol edin.
+
+Sayım · Onarılacak cihazı seri numarasıyla bulun. Ortak ürün kodu tek bir cihazı ayırt etmez.
+
+## Hızlı başlangıç
+_internal dahil tüm klasörü yazılabilir bir konuma alın. WarehouseFinder.exe dosyasını çalıştırın. Klavye modunda, sonunda Enter gönderen okuyucu kullanın. Eşleştirme, Excel veya internet gerekmez.
+
+Excel / CSV yükle ya da Ekle seçin. Sayfa, Başlık satırı ve Önizleme alanlarını kontrol edin. Tarama sütunu için taranan kodun sütununu seçin. Liste yeniden başlatıldığında korunur.
+
+İzlemeyi başlat düğmesine basın. İmleci iş programındaki doğru alana getirin. Bitirince İzlemeyi durdur düğmesine basın.
+
+Bu pencereyi simge durumuna küçültün veya normal iş uygulamanıza geçin. Eşleşince uyarı görünür. Küçültmek izlemeyi sürdürür, kapatmak durdurur.
+
+## Tarama testi
+Uyarıyı dene yalnızca örnek gösterir. Okuyucuyu sınamaz ve kayıt oluşturmaz.
+
+İçe aktarma listeyi değiştirir. Önce dışa aktarın. 示例清单.xlsx dosyasında kod için Parent SKU, vurgu için SKU/Parts seçin. İzlemeyi başlatın. Not Defteri’nde WF-001 barkodunu tarayın. Kod, yeni satır ve kalite kontrolüne teslim uyarısı görünmelidir. Eşleşme geçmişi bölümüne bakın. Gerçek eşleşme sayılır. Liste dışı kod uyarı vermez.
+
+## Liste hazırlama
+Excel / CSV yükle menüsünden Standart şablonu indir seçin veya mevcut başlıkları kullanın. Yalnız kod zorunludur. 001258 için önce metin biçimi seçin. Boş kodlar atlanır. CSV ayıracı virgül veya noktalı virgüldür.
+
+Liste ve uyarı alanlarını ayrı seçin. Talimatı vurgulayın. Bitiş günü dahildir, boşsa süre sınırı yoktur. Aynı başlık sırası için ayarları saklayabilirsiniz. Kaydedilen değerler okunur. Kaynak değişince yeniden içe aktarın.
+
+.xlsx · .xlsm · CSV (UTF-8)
+
+Arama kodu   ·   Ürün adı   ·   Referans   ·   Talimatlar   ·   Notlar   ·   Geçerlilik tarihi
+
+Alanlar  →  Tarama sütunu   ·   Liste sütunları   ·   Uyarı alanları   ·   Vurgu
+
+Geçerlilik tarihi   YYYY-MM-DD
+
+## Eşleşme bilgileri
+Büyük küçük harf ve kenar boşlukları yok sayılır. Aynı kodun iki geçerli satırı birlikte görünür. İlk taramada iki kayıt ve bir tarama vardır. Tekrarda sayaç iki olur. Satırlar kalır. Bu sayı farklı ürün adedi değildir.
+
+Son eşleşmeyi görmek için kaydı ve Ayrıntılar seçeneğini seçin.
+
+## Yönetim ve aktarım
+Enter sonraki alana geçer. Kaydet ile kaydedin. Arama gizli sütunları kapsar. Tek satır düzenleyin. Silme işaretli satırlara, işaret yoksa seçili satıra uygulanır. Son satır silinince izleme durur, geçmiş kalır.
+
+Tüm listeyi aktar gizli sütunlar dahil tüm listeyi verir. Eşleşme geçmişi bölümünde Excel’e aktar yalnız sorgu sonuçlarını verir. Tümü için sorguyu temizleyin.
+
+## Sık sorulanlar
+Uyarı yoksa listeyi, tarihi, baştaki sıfırları ve Enter tuşunu Not Defteri’nde kontrol edin. Yapıştırarak veya bu uygulama içinde sınamayın. Gerekirse zaman sınırlarını ayarlayın. Uzun uyarılar için Uyarı ayarları menüsünde Manuel seçin.
+
+Windows oturumu başına tek örnek çalışır. Ana pencereyi göster pencereyi getirir. İptal durumu korur.
+
+Hıza göre algılanır. En az 3 karakter ve Enter. Hızlı yazmak da uyarı verebilir.
+
+Ayarlar  →  İzleme ayarları
+En uzun aralık (ms)   ≤ 300 ms
+Ortalama aralık sınırı (ms)   < 80 ms
+
+Ayarlar  →  Uyarı ayarları
+Otomatik kapat   3 / 5 / 10 / 15 / 20 / 30 / 60 s · Manuel
+Onay ve kırmızı sayaç ortada. İmleç üzerindeyken düğme yeşil olur.
+İmleç pencere üzerindeyken geri sayımı duraklat ✓ / ✗
+
+## Veri güvenliği
+Diğer pencerelerdeki klavye girişi işlenir. Parola girmeden önce izlemeyi durdurun. Eşleşmeyen metin saklanmaz. Kimliksiz cihazlar bir kanalı paylaşır.
+
+Silmeden veya değiştirmeden önce dışa aktarın. Otomatik yedek yoktur. Paylaşmadan gizli sütunları ve Windows kullanıcı adlarını kontrol edin. Taşımak için programı kapatıp data dahil tüm klasörü kopyalayın.
+
+%LOCALAPPDATA%\WarehouseFinder
+language.txt  ·  alerts.json  ·  monitor.json
+
+## Program hakkında
+F1 ile yardım açılır. Arama terimini yazıp Enter ile sonuçları gezin. Seçimi Ctrl+C ile kopyalayın. Esc ile kapatın. Dil değişikliği listeyi çevirmez.
+
+WarehouseFinder  ·  Windows  ·  Tek bilgisayar
+Ayarlar  →  Hakkında  →  Sürüm geçmişi
+
+Geliştirici   Liu Yonghui
+© 2026 Liu Yonghui. Tüm hakları saklıdır.
+
+WarehouseFinder Free V1.0.0
+Kişisel ve şirket içi kullanım için daima ücretsizdir. Kayıt veya etkinleştirme gerekmez.

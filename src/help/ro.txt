@@ -1,0 +1,88 @@
+## Prezentare
+Scanați în aplicația de lucru. WarehouseFinder compară codul complet cu o singură coloană. Instrucțiunile apar numai la potrivire.
+
+Codul și Enter ajung în câmpul activ. Programul nu localizează stocul, nu modifică inventarul și nu blochează expedierea. Verificați înainte de confirmare.
+
+## Exemple din depozit
+Retururi · Găsiți un produs pentru piese după SKU.
+
+Calitate · Trimiteți la control un lot după număr.
+
+Sortare · Identificați coletul după numărul de urmărire.
+
+Expediere · Verificați accesoriile comenzii înainte de sigilare.
+
+Inventar · Identificați echipamentul de reparat după seria unică. Un cod comun nu distinge unitățile.
+
+## Pornire rapidă
+Păstrați întregul dosar cu _internal într-un loc cu drept de scriere. Porniți WarehouseFinder.exe. Folosiți un cititor în mod tastatură cu Enter la final. Nu necesită asociere, Excel sau internet.
+
+Alegeți Import Excel / CSV sau Adaugă. Verificați Foaie, Rând antet și Previzualizare. La Coloana codului alegeți coloana cu valoarea scanată. Lista rămâne după repornire.
+
+Apăsați Pornește monitorizarea. Plasați cursorul în câmpul corect din aplicația de lucru. La final apăsați Oprește monitorizarea.
+
+Minimizează fereastra sau treci la aplicația de lucru obișnuită. Potrivirile afișează alerte. Monitorizarea continuă la minimizare și se oprește la închidere.
+
+## Test de scanare
+Testează alerta afișează un exemplu fără a verifica cititorul sau a salva rezultate.
+
+Importul înlocuiește lista. Exportați-o întâi. În 示例清单.xlsx alegeți Parent SKU drept cod și SKU/Parts pentru evidențiere. Porniți monitorizarea și scanați codul WF-001 în Notepad. Trebuie să apară codul, un rând nou și instrucțiunea de predare la controlul calității. Verificați Istoric potriviri. Potrivirea se numără. Alte coduri nu produc alerte.
+
+## Pregătirea listei
+În Import Excel / CSV alegeți Descarcă șablonul standard sau păstrați anteturile proprii. Doar codul este obligatoriu. Alegeți format text înainte de a introduce 001258. Codurile goale se omit. În CSV folosiți virgulă sau punct și virgulă.
+
+Selectați separat câmpurile listei și alertei. Evidențiați acțiunea. Data finală este inclusă. Fără dată nu există limită. Puteți memora setările pentru anteturi identice în aceeași ordine. Se citesc valorile salvate. Reimportați după schimbarea sursei.
+
+.xlsx · .xlsm · CSV (UTF-8)
+
+Cod căutat   ·   Denumire produs   ·   Referință   ·   Instrucțiuni   ·   Observații   ·   Valabil până la
+
+Câmpuri  →  Coloana codului   ·   Coloane listă   ·   Câmpuri alertă   ·   Evidențiere
+
+Valabil până la   YYYY-MM-DD
+
+## Rezultatele potrivirii
+Se ignoră majusculele și spațiile de la capete. Două rânduri valabile cu același cod apar împreună. Prima scanare arată două rânduri și o scanare. Următoarea ridică numărul la două. Rândurile rămân. Numărul nu indică obiecte distincte.
+
+Alegeți înregistrarea și Vezi detalii pentru ultima potrivire.
+
+## Gestionare și export
+Enter trece la câmpul următor. Confirmați cu Salvează. Căutarea include coloanele ascunse. Editați un rând. Se șterg rândurile bifate sau cel selectat dacă nu există bife. Ștergerea ultimului oprește monitorizarea. Istoricul rămâne.
+
+Exportă lista completă include toate rândurile și coloanele ascunse. În Istoric potriviri, Export Excel salvează doar rezultatele curente. Goliți filtrul pentru toate.
+
+## Întrebări frecvente
+Nicio alertă? Verificați lista, expirarea, zerourile inițiale și Enter în Notepad. Nu testați prin lipire sau în WarehouseFinder. Ajustați limitele dacă este nevoie. Pentru texte lungi alegeți Manual în Setări alertă.
+
+O singură instanță pe sesiune Windows. Afișează fereastra principală readuce fereastra. Anulează o lasă neschimbată.
+
+Detectare după viteză. Minim 3 caractere și Enter. Tastarea rapidă poate declanșa alerte.
+
+Setări  →  Setări monitorizare
+Interval maxim (ms)   ≤ 300 ms
+Limita mediei (ms)   < 80 ms
+
+Setări  →  Setări alertă
+Închidere automată   3 / 5 / 10 / 15 / 20 / 30 / 60 s · Manual
+Confirmare și cronometru roșu centrate. Butonul devine verde la trecerea cursorului.
+Pauză când cursorul este pe fereastră ✓ / ✗
+
+## Siguranța datelor
+Monitorizarea procesează tastarea din alte ferestre. Opriți-o înainte de parole. Textul fără potrivire nu este salvat. Dispozitivele fără identificator folosesc același canal.
+
+Exportați înainte de ștergere sau înlocuire. Nu există copie automată. Verificați câmpurile ascunse și numele Windows înainte de distribuire. Pentru mutare închideți programul și copiați întregul dosar cu data.
+
+%LOCALAPPDATA%\WarehouseFinder
+language.txt  ·  alerts.json  ·  monitor.json
+
+## Despre program
+F1 deschide ghidul. Scrieți un termen și apăsați Enter pentru rezultatul următor. Ctrl+C copiază selecția. Esc închide ghidul. Schimbarea limbii nu traduce lista.
+
+WarehouseFinder  ·  Windows  ·  Versiune locală
+Setări  →  Despre  →  Istoric versiuni
+
+Dezvoltator   Liu Yonghui
+© 2026 Liu Yonghui. Toate drepturile rezervate.
+
+WarehouseFinder Free V1.0.0
+Gratuit permanent pentru uz personal și intern în companii. Fără înregistrare sau activare.

@@ -1,0 +1,88 @@
+## Introduzione
+Scansiona nel programma abituale. WarehouseFinder confronta il codice completo con una colonna della lista. Mostra le istruzioni solo in caso di corrispondenza.
+
+Il codice e Invio raggiungono il campo attivo. Il programma non localizza la merce, non aggiorna le scorte e non blocca le spedizioni. Controlla prima di confermare.
+
+## Esempi in magazzino
+Resi · Cerca un articolo per ricambi tramite SKU.
+
+Qualità · Invia un lotto al controllo tramite il numero.
+
+Smistamento · Trova un pacco con il codice di tracciamento.
+
+Spedizione · Verifica gli accessori prima di chiudere il collo.
+
+Inventario · Individua il dispositivo da riparare tramite il numero di serie. Un codice comune non distingue le singole unità.
+
+## Avvio rapido
+Conserva tutta la cartella con _internal in un percorso scrivibile. Avvia WarehouseFinder.exe. Usa un lettore in modalità tastiera con Invio finale. Non servono associazione, Excel o internet.
+
+Scegli Importa Excel / CSV o Aggiungi. Controlla Foglio, Riga intestazioni e Anteprima. Per Colonna codice scegli la colonna del codice letto. La lista rimane dopo il riavvio.
+
+Premi Avvia monitoraggio. Posiziona il cursore nel campo di lavoro. Al termine premi Ferma monitoraggio.
+
+Riduci a icona la finestra o passa al programma che usi di solito. Gli avvisi segnalano le corrispondenze. Il monitoraggio continua se riduci a icona e termina alla chiusura.
+
+## Prova di scansione
+Prova avviso mostra un esempio senza provare il lettore né registrare risultati.
+
+Esporta prima di sostituire la lista. In 示例清单.xlsx scegli Parent SKU come codice e SKU/Parts come testo evidenziato. Avvia il monitoraggio e scansiona il codice a barre WF-001 nel Blocco note. Verifica codice, nuova riga e istruzione di consegna al controllo qualità. Consulta Cronologia. La lettura conta. Un codice assente non genera avvisi.
+
+## Preparare la lista
+Da Importa Excel / CSV scegli Scarica modello standard o usa le tue intestazioni. Solo il codice è obbligatorio. Imposta il formato testo prima di inserire 001258. I codici vuoti vengono saltati. CSV con virgola o punto e virgola.
+
+Scegli separatamente i campi di lista e avviso. Evidenzia l’azione. Il giorno di scadenza è incluso. Lascia vuoto per nessuna scadenza. Puoi ricordare le impostazioni per intestazioni identiche nello stesso ordine. Sono letti i valori salvati. Ripeti l’importazione dopo le modifiche.
+
+.xlsx · .xlsm · CSV (UTF-8)
+
+Codice da cercare   ·   Nome articolo   ·   Riferimento   ·   Istruzioni   ·   Note   ·   Valido fino al
+
+Campi  →  Colonna codice   ·   Colonne elenco   ·   Campi avviso   ·   In evidenza
+
+Valido fino al   YYYY-MM-DD
+
+## Leggere i risultati
+Maiuscole e spazi esterni non contano. Due righe valide dello stesso codice appaiono insieme. La prima lettura mostra due righe e una scansione. La seconda porta il contatore a due. Le righe rimangono. Il totale non equivale ai pezzi distinti.
+
+Seleziona una voce e Vedi dettagli per vedere l’ultima corrispondenza.
+
+## Gestione ed esportazione
+Invio passa al campo seguente. Conferma con Salva. La ricerca include le colonne nascoste. Modifica una riga. Si eliminano le righe spuntate o quella selezionata se mancano spunte. Eliminare l’ultima ferma il monitoraggio. La cronologia resta.
+
+Esporta elenco completo include tutte le righe e le colonne nascoste. In Cronologia, Esporta Excel salva solo i risultati correnti. Azzera il filtro per includere tutto.
+
+## Domande frequenti
+Nessun avviso? Controlla lista, scadenza, zeri iniziali e Invio nel Blocco note. Non provare incollando o dentro WarehouseFinder. Regola i tempi se necessario. Per testi lunghi scegli Manuale in Impostazioni avviso.
+
+Una sola istanza per sessione Windows. Mostra finestra principale ripristina la finestra. Annulla la lascia invariata.
+
+Rilevamento per velocità. Almeno 3 caratteri e Invio. La digitazione rapida può generare avvisi.
+
+Impostazioni  →  Impostazioni monitoraggio
+Intervallo massimo (ms)   ≤ 300 ms
+Soglia media (ms)   < 80 ms
+
+Impostazioni  →  Impostazioni avviso
+Chiusura automatica   3 / 5 / 10 / 15 / 20 / 30 / 60 s · Manuale
+Conferma e timer rosso centrati. Il pulsante diventa verde al passaggio del mouse.
+Sospendi il conto alla rovescia al passaggio del mouse ✓ / ✗
+
+## Sicurezza dei dati
+Il monitoraggio elabora la digitazione nelle altre finestre. Fermalo prima di digitare password. Il testo senza corrispondenza non viene salvato. I dispositivi senza identificativo condividono un canale.
+
+Esporta prima di sostituire o eliminare. Nessun backup automatico. Controlla campi nascosti e nomi utente Windows prima di condividere. Per cambiare PC chiudi il programma e copia tutta la cartella inclusa data.
+
+%LOCALAPPDATA%\WarehouseFinder
+language.txt  ·  alerts.json  ·  monitor.json
+
+## Informazioni
+F1 apre la guida. Cerca una parola e premi Invio per il risultato successivo. Ctrl+C copia la selezione. Esc chiude la guida. La lingua non traduce la lista.
+
+WarehouseFinder  ·  Windows  ·  Postazione singola
+Impostazioni  →  Informazioni  →  Versioni
+
+Sviluppatore   Liu Yonghui
+© 2026 Liu Yonghui. Tutti i diritti riservati.
+
+WarehouseFinder Free V1.0.0
+Sempre gratuito per uso personale e interno alle aziende. Senza registrazione o attivazione.

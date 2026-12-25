@@ -1,0 +1,88 @@
+## Überblick
+Scannen Sie wie gewohnt in Ihrem Arbeitsprogramm. WarehouseFinder vergleicht den vollständigen Code mit einer Spalte Ihrer Liste. Nur bei einem Treffer erscheint eine Anweisung.
+
+Code und Eingabetaste erreichen weiterhin das aktive Feld. Das Programm ermittelt keinen Lagerplatz, ändert keine Bestände und sperrt keinen Versand. Prüfen Sie rechtzeitig vor der Buchung.
+
+## Praxisbeispiele
+Retouren · Über die Artikelnummer ein Ersatzteil finden.
+
+Qualität · Eine Charge anhand der Losnummer zur Prüfung geben.
+
+Sortierung · Ein Paket über die Sendungsnummer finden.
+
+Versand · Vor dem Verpacken Zubehör zur Bestellung prüfen.
+
+Inventur · Ein Gerät über die Seriennummer zur Reparatur aussortieren. Gleiche Artikelnummern unterscheiden keine Einzelstücke.
+
+## Schnellstart
+Den ganzen Ordner mit _internal an einem beschreibbaren Ort ablegen. WarehouseFinder.exe starten. Scanner im Tastaturmodus mit abschließendem Enter verwenden. Keine Kopplung, Excel-Installation oder Internetverbindung erforderlich.
+
+Excel / CSV laden oder Hinzufügen wählen. Arbeitsblatt, Kopfzeile und Vorschau prüfen. Unter Scanspalte die Spalte mit dem tatsächlich gescannten Wert wählen. Die Liste bleibt nach dem Neustart erhalten.
+
+Auf Überwachung starten klicken und den Cursor ins Eingabefeld des Arbeitsprogramms setzen. Zum Beenden Überwachung stoppen wählen.
+
+Minimieren Sie dieses Fenster oder wechseln Sie zu Ihrem gewohnten Arbeitsprogramm. Treffer werden angezeigt. Minimieren lässt die Überwachung aktiv, Schließen beendet sie.
+
+## Scan testen
+Hinweis testen zeigt nur eine Vorschau, ohne Scannerprüfung oder Eintrag.
+
+Ein Import ersetzt die Liste. Vorher exportieren. In 示例清单.xlsx für Scanspalte die Spalte Parent SKU und für Hervorheben die Spalte SKU/Parts wählen. Überwachung starten und einen Barcode mit WF-001 im Editor scannen. Code und Zeilenumbruch erscheinen, dazu ein Hinweis zur Übergabe an die Qualitätsprüfung. Unter Trefferverlauf nachsehen. Echte Treffer zählen. Fremde Codes lösen keinen Hinweis aus.
+
+## Liste vorbereiten
+Standardvorlage herunterladen über Excel / CSV laden laden oder eigene Überschriften behalten. Nur der Code ist Pflicht. Vor der Eingabe Textformat wählen, damit 001258 erhalten bleibt. Leere Codes werden übersprungen. CSV mit Komma oder Semikolon trennen.
+
+Listenansicht und Hinweis getrennt einstellen. Arbeitsanweisung hervorheben. Das Ablaufdatum gilt einschließlich dieses Tages. Leer bedeutet unbegrenzt. Einstellungen für identische Spaltenfolgen merken lassen. Es werden nur gespeicherte Werte gelesen. Änderungen neu importieren.
+
+.xlsx · .xlsm · CSV (UTF-8)
+
+Suchcode   ·   Artikelname   ·   Referenz   ·   Anweisung   ·   Notizen   ·   Gültig bis
+
+Felder  →  Scanspalte   ·   Listenspalten   ·   Popup-Felder   ·   Hervorheben
+
+Gültig bis   YYYY-MM-DD
+
+## Treffer verstehen
+Großschreibung und äußere Leerzeichen spielen keine Rolle. Zwei gültige Zeilen zum selben Code erscheinen gemeinsam. Beim ersten Scan sehen Sie zwei Einträge und einen Scan. Der nächste Scan zählt in dieser Liste als zweiter. Der Artikel bleibt erhalten. Die Anzahl ist keine Stückzahl.
+
+Eintrag wählen und mit Details anzeigen die zuletzt gefundenen Zeilen ansehen.
+
+## Listen und Export
+Enter wechselt das Feld. Mit Speichern abschließen. Die Suche erfasst ausgeblendete Spalten. Eine Zeile bearbeiten oder mehrere zum Löschen ankreuzen. Ohne Häkchen gilt die markierte Zeile. Nach der letzten Löschung stoppt die Überwachung. Der Verlauf bleibt.
+
+Liste exportieren enthält alle Zeilen und ausgeblendeten Spalten. Unter Trefferverlauf exportiert Excel-Export nur die aktuelle Abfrage. Für alle Einträge das Suchfeld leeren und erneut suchen.
+
+## Häufige Fragen
+Kein Treffer? Liste, Ablaufdatum, führende Nullen und Enter im Editor prüfen. Nicht in WarehouseFinder testen oder Text einfügen. Bei Bedarf die Zeitgrenzen anpassen. Für lange Hinweise unter Hinweiseinstellungen die Option Manuell wählen.
+
+Eine Instanz pro Windows-Sitzung. Hauptfenster anzeigen holt das Fenster zurück. Abbrechen lässt es unverändert.
+
+Erkennung nach Tempo. Mindestens 3 Zeichen und Enter. Schnelles Tippen kann Treffer auslösen.
+
+Einstellungen  →  Überwachung einstellen
+Maximaler Abstand (ms)   ≤ 300 ms
+Mittlerer Abstand unter (ms)   < 80 ms
+
+Einstellungen  →  Hinweiseinstellungen
+Automatisch schließen   3 / 5 / 10 / 15 / 20 / 30 / 60 s · Manuell
+Zentrierte Bestätigung mit rotem Countdown. Die Taste wird bei Mausberührung grün.
+Countdown bei Mauszeiger im Fenster anhalten ✓ / ✗
+
+## Datenschutz
+Während der Überwachung werden Tastatureingaben anderer Fenster verarbeitet. Vor Passwörtern stoppen. Nicht passende Texte werden nicht gespeichert. Eingaben ohne Gerätekennung teilen sich einen Kanal.
+
+Vor Austausch oder Löschung exportieren. Keine automatische Sicherung. Vor Weitergabe ausgeblendete Felder und Windows-Benutzernamen prüfen. Für einen PC-Wechsel das Programm schließen und den ganzen Ordner einschließlich data kopieren.
+
+%LOCALAPPDATA%\WarehouseFinder
+language.txt  ·  alerts.json  ·  monitor.json
+
+## Über das Programm
+F1 öffnet die Hilfe. Suchbegriff eingeben und mit Enter zum nächsten Treffer springen. Markierten Text mit Ctrl+C kopieren. Esc schließt die Hilfe. Die Sprachwahl übersetzt keine Listendaten.
+
+WarehouseFinder  ·  Windows  ·  Einzelplatz
+Einstellungen  →  Über  →  Versionsverlauf
+
+Entwickler   Liu Yonghui
+© 2026 Liu Yonghui. Alle Rechte vorbehalten.
+
+WarehouseFinder Free V1.0.0
+Dauerhaft kostenlos für Privatpersonen und den internen Einsatz in Unternehmen. Keine Registrierung oder Aktivierung.

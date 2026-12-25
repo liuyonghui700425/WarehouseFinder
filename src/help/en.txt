@@ -1,0 +1,88 @@
+## Overview
+Keep scanning in your usual application. WarehouseFinder checks each complete code against one column of your watch list. A match shows the instructions. Other codes pass without an alert.
+
+The code and Enter still reach the active field. The app cannot locate stock, change inventory or block a shipment. Scan before the last point where you can intervene.
+
+## Warehouse examples
+Returns · Flag a product by SKU to recover a spare part.
+
+Quality · Route a batch for inspection by scanning its lot number.
+
+Sorting · Find one parcel by tracking number.
+
+Dispatch · Check an order for missing accessories before sealing it.
+
+Assets · Use a serial number to identify a unit due for repair. A shared product code cannot distinguish individual units.
+
+## Quick start
+Keep the whole folder, including _internal, in a writable location. Run WarehouseFinder.exe. Use a keyboard-mode scanner with an Enter suffix. No pairing, Excel installation or internet access is required.
+
+Choose Import Excel / CSV or Add. Check Sheet, Header row and Preview. Set Scan column to the column that matches the actual scan. The list survives a restart.
+
+Click Start monitoring. Put the cursor in the destination field in your work application. Use Stop monitoring when finished.
+
+Minimize this window or switch to your usual work application. Matches trigger alerts. Minimizing keeps monitoring active. Closing stops it.
+
+## Test a scan
+Test alert previews the alert without recording a match or testing the scanner.
+
+Importing a sample replaces the current list. Export first. In 示例清单.xlsx choose Parent SKU for Scan column and SKU/Parts for Highlight. Start monitoring. Scan a barcode encoding WF-001 into Notepad. Expect the code, a new line and an instruction to hand the item to quality control. Check Match history. A real match counts. A code outside the list should type normally without an alert.
+
+## Prepare a list
+Download Download standard template from Import Excel / CSV or keep your own headers. Only the code is required. Format codes as text before entering them to preserve 001258. Blank codes are skipped. Use comma or semicolon for CSV.
+
+Choose table and alert fields separately. Highlight the action. An optional expiry date includes that day. Blank means no expiry. Check the preview and save your choices for identical headers in the same order. Only saved values are read. Reimport to pick up source changes.
+
+.xlsx · .xlsm · CSV (UTF-8)
+
+Search Code   ·   Item Name   ·   Reference   ·   Instructions   ·   Notes   ·   Valid Until
+
+Fields  →  Scan column   ·   List columns   ·   Popup fields   ·   Highlight
+
+Valid Until   YYYY-MM-DD
+
+## Read a match
+Case and outer spaces are ignored. Two valid rows for one code appear together. The first scan shows two rows and one scan. A second scan raises the count to two for this batch. The item stays on the list. Counts need not represent distinct items.
+
+Select a record and use View details to see the last matching rows.
+
+## Manage and export
+Enter moves to the next field. Click Save to commit. Search includes hidden columns. Edit one row or tick several to delete. Without ticks the selected row is deleted. Removing the last row stops monitoring. History remains.
+
+Export full list includes all rows and hidden columns. In Match history, Export Excel saves the current query only. Clear the query to include all records.
+
+## Troubleshooting
+No alert? Check the active list, expiry, leading zeros and the Enter suffix in Notepad. Scans inside WarehouseFinder and pasted text are not a valid test. Adjust the limits below only if needed. For long instructions choose Manual under Alert settings.
+
+Only one copy per Windows session. Choose Show main window to restore it or Cancel to leave it as it is.
+
+Keyboard-mode scans are detected by speed. At least 3 characters and Enter. Fast typing may trigger alerts.
+
+Settings  →  Monitoring settings
+Maximum gap (ms)   ≤ 300 ms
+Mean gap limit (ms)   < 80 ms
+
+Settings  →  Alert settings
+Auto-close   3 / 5 / 10 / 15 / 20 / 30 / 60 s · Manual
+Centered confirmation and red timer. The button turns green on hover.
+Pause countdown on hover ✓ / ✗
+
+## Data and privacy
+Monitoring processes keyboard input in other windows. Stop before typing passwords. Unmatched text is not stored. Inputs without a device ID share one channel.
+
+Export before replacing or deleting. There is no automatic backup. Check hidden fields and Windows usernames before sharing. Close the app and copy the entire folder including data to move computers.
+
+%LOCALAPPDATA%\WarehouseFinder
+language.txt  ·  alerts.json  ·  monitor.json
+
+## About the app
+Use F1 to open the guide. Type a term and press Enter repeatedly to cycle through results. Select text and press Ctrl+C to copy. Esc closes the guide. Changing the interface language does not translate your list.
+
+WarehouseFinder  ·  Windows  ·  Standalone
+Settings  →  About  →  Release history
+
+Developer   Liu Yonghui
+© 2026 Liu Yonghui. All rights reserved.
+
+WarehouseFinder Free V1.0.0
+Permanently free for personal and internal business use. No registration or activation.

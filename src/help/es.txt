@@ -1,0 +1,88 @@
+## Introducción
+Escanea en tu aplicación habitual. WarehouseFinder compara el código completo con una sola columna de la lista. Solo muestra instrucciones cuando encuentra una coincidencia.
+
+El código y la tecla Intro llegan al campo activo. El programa no localiza mercancía, modifica existencias ni bloquea envíos. Revisa antes de confirmar.
+
+## Casos de uso
+Devoluciones · Localiza un artículo para repuestos por su SKU.
+
+Calidad · Aparta un lote por su número.
+
+Clasificación · Identifica un paquete por su número de seguimiento.
+
+Envíos · Comprueba los accesorios del pedido antes de cerrar la caja.
+
+Inventario · Identifica el equipo que requiere reparación por su número de serie. Un código común no distingue unidades.
+
+## Inicio rápido
+Conserva la carpeta completa con _internal en una ubicación con permiso de escritura. Abre WarehouseFinder.exe. Usa un lector en modo teclado que envíe Intro al final. No necesitas vincularlo, instalar Excel ni conectarte a internet.
+
+Elige Importar Excel / CSV o Añadir. Revisa Hoja, Fila de títulos y Vista previa. En Columna del código selecciona la columna del código que lees. La lista se conserva al reiniciar.
+
+Pulsa Iniciar escucha. Sitúa el cursor en el campo de trabajo. Al terminar elige Detener escucha.
+
+Minimiza esta ventana o cambia a tu aplicación de trabajo habitual. Las coincidencias generan avisos. Minimizar mantiene la escucha y cerrar la detiene.
+
+## Probar el escáner
+Probar aviso muestra un ejemplo sin probar el lector ni guardar resultados.
+
+La importación sustituye la lista. Expórtala primero. En 示例清单.xlsx elige Parent SKU como código y SKU/Parts como texto destacado. Inicia la escucha y escanea el código de barras WF-001 en el Bloc de notas. Comprueba el código, el salto de línea y la instrucción de entrega a control de calidad. Consulta Historial. La lectura cuenta. Los códigos ajenos no generan avisos.
+
+## Preparar la lista
+En Importar Excel / CSV elige Descargar plantilla estándar o usa tus encabezados. Solo el código es obligatorio. Aplica formato de texto antes de escribir 001258. Se omiten los códigos vacíos. Usa coma o punto y coma en CSV.
+
+Elige por separado los campos de la lista y del aviso. Destaca la acción. La fecha final es inclusiva. En blanco no caduca. Puedes guardar ajustes para encabezados idénticos en el mismo orden. Se leen valores guardados. Vuelve a importar tras modificar el original.
+
+.xlsx · .xlsm · CSV (UTF-8)
+
+Código de búsqueda   ·   Nombre del artículo   ·   Referencia   ·   Instrucciones   ·   Notas   ·   Válido hasta
+
+Campos  →  Columna del código   ·   Columnas de lista   ·   Campos del aviso   ·   Destacar
+
+Válido hasta   YYYY-MM-DD
+
+## Leer los resultados
+Se ignoran las mayúsculas y los espacios de los extremos. Dos filas vigentes del mismo código aparecen juntas. La primera lectura muestra dos filas y un escaneo. La siguiente eleva el contador a dos. Las filas permanecen. El contador no representa unidades distintas.
+
+Elige un registro y Ver detalles para consultar la última coincidencia.
+
+## Gestión y exportación
+Intro pasa al campo siguiente. Confirma con Guardar. La búsqueda incluye columnas ocultas. Edita una fila. Se borran las filas marcadas o la seleccionada si no hay marcas. Eliminar la última detiene la escucha y conserva el historial.
+
+Exportar lista completa incluye todas las filas y columnas ocultas. En Historial, Exportar Excel guarda solo los resultados actuales. Quita el filtro para incluir todo.
+
+## Preguntas frecuentes
+¿Sin aviso? Revisa la lista, la vigencia, los ceros iniciales y la tecla Intro en el Bloc de notas. No pruebes pegando texto ni dentro de WarehouseFinder. Ajusta los tiempos si es necesario. Para textos largos elige Manual en Ajustes de aviso.
+
+Una instancia por sesión de Windows. Mostrar ventana principal restaura la ventana. Cancelar la deja como está.
+
+Detección por velocidad. Mínimo 3 caracteres e Intro. Escribir rápido puede activar avisos.
+
+Ajustes  →  Ajustes de escucha
+Intervalo máximo (ms)   ≤ 300 ms
+Límite medio (ms)   < 80 ms
+
+Ajustes  →  Ajustes de aviso
+Cierre automático   3 / 5 / 10 / 15 / 20 / 30 / 60 s · Manual
+Confirmación y contador rojo centrados. El botón se vuelve verde al pasar el cursor.
+Pausar la cuenta atrás al pasar el cursor sobre la ventana ✓ / ✗
+
+## Protección de datos
+La escucha procesa pulsaciones en otras ventanas. Detenla antes de escribir contraseñas. El texto sin coincidencia no se guarda. Los dispositivos sin identificador comparten un canal.
+
+Exporta antes de borrar o sustituir. No hay copia automática. Revisa campos ocultos y usuarios de Windows antes de compartir. Para cambiar de equipo cierra el programa y copia toda la carpeta con data.
+
+%LOCALAPPDATA%\WarehouseFinder
+language.txt  ·  alerts.json  ·  monitor.json
+
+## Acerca del programa
+F1 abre la guía. Escribe una palabra y pulsa Intro para recorrer los resultados. Ctrl+C copia la selección. Esc cierra la guía. El cambio de idioma no traduce la lista.
+
+WarehouseFinder  ·  Windows  ·  Versión local
+Ajustes  →  Acerca de  →  Versiones
+
+Desarrollador   Liu Yonghui
+© 2026 Liu Yonghui. Todos los derechos reservados.
+
+WarehouseFinder Free V1.0.0
+Gratis para siempre para uso personal e interno de empresas. Sin registro ni activación.

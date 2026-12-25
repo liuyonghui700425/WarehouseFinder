@@ -1,0 +1,16 @@
+data/
+backups/
+*.db*
+*.sqlite*
+*.log
+*.spec
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+.env*
+*.csv
+*.xlsx
+!src/templates/*.xlsx
+!WarehouseFinder-demo.xlsx

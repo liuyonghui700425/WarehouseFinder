@@ -1,0 +1,12 @@
+VSVersionInfo(
+ ffi=FixedFileInfo(filevers=(1,0,0,0),prodvers=(1,0,0,0),mask=0x3f,flags=0,OS=0x40004,fileType=1,subtype=0,date=(0,0)),
+ kids=[StringFileInfo([StringTable('040904b0',[
+ StringStruct('CompanyName','Liu Yonghui'),
+ StringStruct('FileDescription','WarehouseFinder Free'),
+ StringStruct('FileVersion','1.0.0.0'),
+ StringStruct('InternalName','WarehouseFinder'),
+ StringStruct('LegalCopyright','© 2026 Liu Yonghui'),
+ StringStruct('OriginalFilename','WarehouseFinder.exe'),
+ StringStruct('ProductName','WarehouseFinder Free'),
+ StringStruct('ProductVersion','1.0.0')])]),
+ VarFileInfo([VarStruct('Translation',[1033,1200])])])
