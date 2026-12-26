@@ -1,8 +1,10 @@
 # WarehouseFinder Free
 
+**English** · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 > **Built by a warehouse worker, for warehouse workers.**
 
-[简体中文](README.zh-CN.md) · Windows x64 · Standalone · v1.0.0
+Windows x64 · Standalone · v1.0.0
 
 ## Scan once in your usual software. Get an alert when a barcode matches.
 

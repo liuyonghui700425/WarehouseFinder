@@ -1,8 +1,10 @@
 # WarehouseFinder Free · 我找到了
 
+[English](README.md) · **简体中文** · [Deutsch](README.de.md)
+
 > **由仓库工作人员开发，为仓库工作人员服务。**
 
-[English](README.md) · Windows x64 单机版 V1.0.0
+Windows x64 单机版 V1.0.0
 
 ## 照常扫码，遇到目标条码自动弹窗提醒
 
@@ -18,9 +20,11 @@
 
 **绿色便携版，免安装。** 完整解压 ZIP 后双击 `WarehouseFinder.exe` 即可使用，无需安装 Python 或 Excel。运行时会在本机保存数据和偏好设置。
 
-![示例主界面](images/main.png)
+![示例主界面](images/main-zh-CN.png)
 
-![示例提醒](images/match.png)
+![示例提醒](images/match-zh-CN.png)
+
+截图使用中文示例数据。下方供试用的 Excel 清单保留英文表头和处理要求。
 
 ## 实际工作场景
 
@@ -33,7 +37,7 @@ WarehouseFinder 在商品被扫码时提醒你，不会主动定位库存或修�
 ## 用两个条码试一试
 
 1. 将程序包完整解压到有写入权限的本地目录，保留 `_internal` 文件夹，启动 `WarehouseFinder.exe`。
-2. 在空白安装中导入[示例清单](WarehouseFinder-demo.xlsx)。**导入会替换当前清单，请先导出已有数据。**
+2. **导入会替换当前清单，请先导出已有数据。** 然后导入[示例清单](WarehouseFinder-demo.xlsx)。
 3. 匹配列选 **Search Code**，重点提示选 **Instructions**。没有截止日期时，有效期列留空。误选订单日期可能导致整份清单过期。
 4. 点击“开始监听”，切换到空白记事本。使用键盘模式扫描枪，设置每次扫码后自动发送回车。
 
